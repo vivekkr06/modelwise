@@ -38,8 +38,12 @@ class _Noop:
 
 
 @contextmanager
-def trace_request(name: str, input: dict, metadata: dict):
-    """Yields the root span (or a no-op). Use span.update(output=..., metadata=...) inside."""
+def trace_request(name: str, input: dict, metadata: dict, session_id: str | None = None,
+                  tags: list[str] | None = None):
+    """Yields the root span (or a no-op). Use span.update(output=..., metadata=...) inside.
+
+    session_id groups all requests from one visitor's browser session in Langfuse's Sessions view.
+    """
     lf = client()
     if not lf:
         yield _Noop()
@@ -51,7 +55,15 @@ def trace_request(name: str, input: dict, metadata: dict):
         yield _Noop()
         return
     with cm as span:
-        yield span
+        try:
+            from langfuse import propagate_attributes
+
+            attrs = propagate_attributes(session_id=session_id, tags=tags, trace_name=name)
+        except Exception as exc:  # older SDKs: trace still recorded, just without session/tags
+            print(f"Langfuse session/tags not set: {exc}")
+            attrs = nullcontext()
+        with attrs:
+            yield span
     try:
         lf.flush()
     except Exception:
