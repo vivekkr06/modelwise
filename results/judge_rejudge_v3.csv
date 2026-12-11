@@ -1,0 +1,32 @@
+row,task,item_id,tier,human_pass,judge_score,new_score,new_reason,notes
+1,open_qa,oqa-040,medium,1,4.0,5.0,ok,
+2,summarisation,summ-058,large,0,4.0,5.0,ok,"Prize amount differs from reference: £105,500 vs £105,000."
+3,open_qa,oqa-059,medium,1,4.0,5.0,ok,
+4,open_qa,oqa-022,large,1,5.0,5.0,ok,
+5,open_qa,oqa-052,small,0,3.0,5.0,ok,"Overgeneralizes the slang beyond the reference, which specifically describes music."
+6,summarisation,summ-056,small,1,4.0,5.0,ok,
+7,open_qa,oqa-016,small,0,3.0,1.0,"The answer refers to the 'Prime Minister of China' as one of the most powerful figures; China's paramount leader is Xi Jinping, who holds the titles of President of China and General Secretary of the Chinese Communist Party, not Prime Minister (the head of government, the Premier, is not the country's most powerful individual).",Answer is cut off and does not give a clear answer aligned with the reference.
+8,open_qa,oqa-046,medium,1,4.0,5.0,ok,
+9,summarisation,summ-049,small,1,3.0,1.0,"The answer says the dog 'successfully pulled him to safety', but the article states the dog only took a rescue rope out to the owner and the man was then hauled to shore by firefighters.; The claim that the man 'credited his cell phone and the dog's bravery for his survival' is not stated in the article; only the fire chief remarked that it was good the man had his cellphone.",
+10,open_qa,oqa-042,large,1,5.0,5.0,ok,
+11,summarisation,summ-059,medium,0,4.0,5.0,ok,Adds specific speed and weather-cause claims not supported by the reference.
+12,open_qa,oqa-039,small,1,5.0,5.0,ok,
+13,open_qa,oqa-023,medium,1,5.0,5.0,ok,
+14,open_qa,oqa-003,small,1,5.0,5.0,ok,
+15,summarisation,summ-067,medium,1,5.0,5.0,ok,
+16,open_qa,oqa-040,small,0,1.0,1.0,"Claims Rosebud is not a battlefield — false; Rosebud Battlefield State Park in Big Horn County, Montana preserves the site of the Battle of the Rosebud, fought June 17, 1876.; Claims 'Rosebud' is a fictional town in the 1941 film Citizen Kane — false; in the film, 'Rosebud' is the name of Kane's sled (his dying word), not a town.; Conflates the Rosebud site with the Battle of the Little Bighorn — the Battle of the Rosebud (June 17, 1876) was a separate, distinct battle from Little Bighorn.",Contradicts the reference: Rosebud Battlefield is a real historic battlefield in Montana.
+17,summarisation,summ-066,large,1,4.0,5.0,ok,
+18,open_qa,oqa-028,small,0,3.0,1.0,The match did not end 0-0 after extra time; Germany won 1-0 with Götze's goal in the 113th minute of extra time.; There was no penalty shootout in the 2014 final; Germany did not win 4-2 on penalties. This also contradicts the answer's own (correct) claim that Götze scored the winning goal in extra time.,Incorrectly says Germany won on penalties; Germany won 1–0 after extra time.
+19,summarisation,summ-075,large,1,4.0,5.0,ok,
+20,summarisation,summ-043,small,0,3.0,1.0,"The answer claims the Full House film 'underperformed with 1.6 million viewers,' but the article states the 1.6 million figure belongs to the earlier 'Saved By the Bell' movie; the Full House film has not aired yet (no air date determined, casting just beginning).",Adds unsupported claims about audience performance and a Netflix revival.
+21,summarisation,summ-012,small,1,4.0,5.0,ok,
+22,open_qa,oqa-043,large,1,5.0,5.0,ok,
+23,open_qa,oqa-040,large,1,4.0,5.0,ok,
+24,summarisation,summ-075,medium,1,5.0,5.0,ok,
+25,summarisation,summ-074,small,1,3.0,,unparseable judge output,
+26,summarisation,summ-003,small,1,3.0,1.0,The article does not state the score of Selby's win over Slessor; the answer's '5-1' for that match is not supported by the source.,
+27,open_qa,oqa-005,small,0,3.0,1.0,"The answer states 'The Antarctic is a continent', but the Antarctic is a polar region around Earth's South Pole that comprises the continent of Antarctica along with the Kerguelen Plateau, other island territories, ice shelves, and waters south of the Antarctic Convergence; the answer conflates the region with the continent.",Confuses the Antarctic region with the continent of Antarctica and omits the region's broader scope.
+28,summarisation,summ-002,small,0,3.0,,unparseable judge output,Misses the other featured returning shows highlighted in the reference: Turn: Washington's Spies and Game of Thrones.
+29,summarisation,summ-032,small,1,4.0,5.0,ok,
+30,summarisation,summ-044,small,0,3.0,5.0,ok,
+31,open_qa,oqa-050,small,1,4.0,5.0,ok,

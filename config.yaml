@@ -1,0 +1,50 @@
+# Pareto Router Lab — configuration
+#
+# Fill in the model IDs after running:  python scripts/list_models.py
+# Prices are USD per 1M tokens. list_models.py prints the live prices;
+# copy them here so every run records what it cost at the time.
+
+api:
+  base_url: https://api.tokenfactory.nebius.com/v1/
+  api_key_env: NEBIUS_API_KEY
+  timeout_s: 120
+  max_retries: 4
+
+# Routed models, cheapest first. The router only ever picks from these.
+models:
+  small:
+    id: Qwen/Qwen3-30B-A3B-Instruct-2507
+    price_in: 0.10
+    price_out: 0.30
+  medium:
+    id: deepseek-ai/DeepSeek-V4.1-Flash-1017
+    price_in: 0.30
+    price_out: 1.20
+  large:
+    id: deepseek-ai/DeepSeek-V4-Pro-0813
+    price_in: 1.32
+    price_out: 3.96
+
+judge:
+  id: zai-org/GLM-5.4
+  price_in: 1.40
+  price_out: 4.40
+  pass_threshold: 4
+
+generation:
+  temperature: 0.0
+  max_tokens: 6000
+
+dataset:
+  seed: 42
+  test_fraction: 0.3
+  counts:                          # ~300 prompts total
+    math: 80
+    extraction: 80
+    summarisation: 80
+    open_qa: 60
+
+paths:
+  eval_set: data/eval_set.jsonl
+  cache_db: results/cache.sqlite
+  responses: results/responses.jsonl

@@ -1,0 +1,26 @@
+{
+  "models": {
+    "small": {
+      "id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "price_in": 0.1,
+      "price_out": 0.3
+    },
+    "medium": {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "price_in": 0.3,
+      "price_out": 1.2
+    },
+    "large": {
+      "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "price_in": 1.32,
+      "price_out": 3.96
+    }
+  },
+  "judge": "zai-org/GLM-5.4",
+  "cheap": "small",
+  "fallback": "medium",
+  "threshold": 0.89,
+  "max_tokens": 6000,
+  "max_tokens_by_task": {},
+  "n_test": 90
+}
