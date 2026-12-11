@@ -99,3 +99,11 @@ docs/               architecture, product doc, build log
   the prompt predicts which ones the small model gets right. Details in the [build log](docs/build-log.md).
 
 Built with about $10 of API credit.
+
+## What's next
+
+- **Scale the evaluation without new API spend.** Run the same router method on pre-scored routing
+  benchmarks (LLMRouterBench, SPROUT), where every model's answer is already graded and a direct comparison with published routers.
+- **Learn from real traffic.** Grade live requests already traced in Langfuse with the judge, and
+  retrain the router on real use instead of benchmarks.
+- **Eval gate in CI.** Run a promptfoo slice on every push and fail the build if quality drops.
